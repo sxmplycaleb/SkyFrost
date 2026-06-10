@@ -1,0 +1,10 @@
+{
+  "name": "widewildweather",
+  "version": "1.0.0",
+
+  "scripts": {
+    "dev": "node preview-server.js",
+    "start": "node preview-server.js"
+  },
+  "private": true
+}
